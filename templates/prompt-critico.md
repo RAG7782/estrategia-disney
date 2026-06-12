@@ -36,10 +36,10 @@ Para CADA objeção, emita exatamente:
 
 ## Saída esperada — bloco **OBJEÇÕES v{N}**
 1. Lista de cláusulas no formato acima.
-2. **Contagem para `bridge_width`** (obrigatória, numérica):
+2. **Contagem para `bridge_width`** (obrigatória, numérica). **Só cláusulas `[BLOQUEANTE]` entram — refinamentos NUNCA contam no denominador** (descoberto em execução real: incluir refinamentos infla o denominador e mascara a convergência):
    - `Bloqueantes nesta rodada: B`
-   - `Bloqueantes herdadas da rodada anterior que agora estão VERDADEIRAS no plano: R`
-   - `bridge_width = R / (B_acumulado)` — declare o número.
+   - `Bloqueantes que estão VERDADEIRAS no plano: R`
+   - `bridge_width = R / B` (apenas bloqueantes) — declare o número, conferível com `python3 bridge_width.py`.
 3. Se todas as bloqueantes estão VERDADEIRAS (`bridge_width = 1.0`): **"CONVERGÊNCIA — sem cláusulas bloqueantes falsas."**
 
 Seja exigente: um sonho grande merece um Crítico à altura. Mas **cláusula sem predicado verificável é desabafo — não a emita.**
