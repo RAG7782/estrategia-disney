@@ -1,0 +1,34 @@
+[
+  {
+    "round": 1,
+    "note": "Crítico v1: 4 bloqueantes (OBJ-1,2,4,5), nenhuma resolvida ainda",
+    "blocking_clauses": [
+      {"text": "OBJ-1 motor de aquisição de audiência", "resolved": false, "fundamental": true},
+      {"text": "OBJ-2 meta 38k downloads órfã", "resolved": false, "fundamental": true},
+      {"text": "OBJ-4 carga FASE 3 cabe em horas", "resolved": false, "fundamental": false},
+      {"text": "OBJ-5 FASE 4 dispara por calendário", "resolved": false, "fundamental": false}
+    ]
+  },
+  {
+    "round": 2,
+    "note": "Realista v2 fechou as 4; bridge_width aparente 1.0 (mas piso B impede parar)",
+    "blocking_clauses": [
+      {"text": "OBJ-1 motor de aquisição (LinkedIn primário)", "resolved": true, "fundamental": true},
+      {"text": "OBJ-2 meta derivada 3x mediana eps 1-3", "resolved": true, "fundamental": true},
+      {"text": "OBJ-4 orçamento de horas decomposto host||editor", "resolved": true, "fundamental": false},
+      {"text": "OBJ-5 gate D+180 duplo limiar", "resolved": true, "fundamental": false}
+    ]
+  },
+  {
+    "round": 3,
+    "note": "Crítico v3 confirmou 4 fechadas mas abriu OBJ-6 e OBJ-7 (inconsistencia de funil ~30x)",
+    "blocking_clauses": [
+      {"text": "OBJ-1 (confirmada via OBJ-6 estrutura ok)", "resolved": true, "fundamental": true},
+      {"text": "OBJ-2 meta derivada", "resolved": true, "fundamental": true},
+      {"text": "OBJ-4 horas (reaberta: nao conta LinkedIn+lista)", "resolved": true, "fundamental": false},
+      {"text": "OBJ-5 gate D+180", "resolved": true, "fundamental": false},
+      {"text": "OBJ-6 metas LinkedIn sem gatilho de recalibracao", "resolved": false, "fundamental": false},
+      {"text": "OBJ-7 funil de captura inconsistente (480 cliques vs 15000 visitas)", "resolved": false, "fundamental": false}
+    ]
+  }
+]
