@@ -1,20 +1,19 @@
 ---
-name: estrategia-disney
+name: idea-forge
 description: >
-  Executa de fato a Estratégia de Criatividade Disney (Robert Dilts & Todd Epstein,
-  modelando Walt Disney): submete uma ideia, sonho ou plano a TRÊS estilos de
-  pensamento em SEQUÊNCIA — Sonhador (visão sem inibição), Realista (plano de ação
-  executável) e Crítico construtivo (falhas e brechas) — em vez de simultaneamente,
-  que é o que produz o "pensamento embaralhado" que mata grandes ideias. A skill não
-  apenas instrui: encarna cada papel como sub-agente isolado (separação espacial real),
-  roda 1 passagem completa Sonhador→Realista→Crítico e depois itera o ciclo
-  Realista⇄Crítico por no mínimo mais 2 rodadas (≥3 no total) até convergir num plano
-  que o Crítico aprove — ou retorna ao Sonhador se nenhum plano viável emergir. Use
-  quando o usuário pedir "estratégia Disney", "técnica Disney", "sonhador realista
-  crítico", "transforme essa ideia em plano", "valide meu sonho", ou trouxer uma ideia
-  grande/ambiciosa que precisa virar plano executável e robusto. A convergência é medida
-  por `bridge_width` (cláusulas decidíveis resolvidas/totais ≥ 0.85), não por opinião do
-  agente; flag `--multi-model` aciona Crítico de 3 personas via têmpera Forja.
+  Forja uma ideia bruta num plano de ação executável e testado. Submete a ideia a TRÊS
+  papéis de pensamento em SEQUÊNCIA, cada um como sub-agente isolado: Visionário (visão
+  sem inibição), Planejador (plano de ação concreto com critérios verificáveis) e Crítico
+  construtivo (falhas e brechas como cláusulas decidíveis). Roda 1 passagem completa e
+  depois itera o ciclo Planejador⇄Crítico por ≥3 rodadas até a CONVERGÊNCIA SER MEDIDA —
+  não opinada: a parada é `bridge_width = cláusulas bloqueantes resolvidas / totais ≥ 0.85`,
+  não "o Crítico achou bom". Critérios de sucesso viram testes executáveis (Verify); o
+  Planejador tem guarda anti-alucinação (todo número com fonte ou marcado estimativa).
+  Use quando o usuário pedir "transforme essa ideia em plano", "valide essa ideia",
+  "tire isso do papel", "estrutura esse projeto", ou trouxer uma ideia grande/ambiciosa
+  que precisa virar plano robusto. Flag `--multi-model` aciona Crítico de 3 personas.
+  Fundamentação: modela a sequência cognitiva de Walt Disney (Sonhador/Realista/Crítico),
+  formalizada por Dilts & Epstein, instrumentada aqui com parada por métrica auditável.
 ---
 
 # Skill: Estratégia de Criatividade Disney
@@ -132,7 +131,7 @@ O output da skill morre na sessão se não for persistido. Se o sonho processado
 ```python
 im_enc(
     experience="Estratégia Disney concluída: '<sonho>' → PLANO APROVADO (bridge_width=<X>)",
-    tags="estrategia-disney plano-aprovado <dominio>",
+    tags="idea-forge plano-aprovado <dominio>",
     resolves_intent="intent_XXXXXXXX"   # o ID da intenção que este plano cumpre
 )
 im_mw_update(node_id="<id retornado>", delta=+0.05)   # plano útil sobe de tier
