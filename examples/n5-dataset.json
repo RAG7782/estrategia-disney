@@ -1,0 +1,55 @@
+{
+  "experimento": "Estratégia Disney — medição de bridge_width em 5 sonhos diversos",
+  "data": "2026-06-13",
+  "theta": 0.85,
+  "regra_piso": 3,
+  "regra_teto": 5,
+  "metrica": "bridge_width = bloqueantes_resolvidas / bloqueantes_totais (refinamentos NÃO contam)",
+  "casos": [
+    {
+      "sonho": "podcast tributário",
+      "trajetoria_bw": [0.00, 1.00, 0.67, 1.00, 1.00],
+      "rodada_final": 5,
+      "bw_final": 1.00,
+      "veredito": "APROVADO",
+      "convergencia_ilusoria_detectada": true,
+      "nota": "R2 fechou 4/4 aparente; R3 abriu inconsistência aritmética de funil ~30x; R4 reconciliou; R5 confirmou"
+    },
+    {
+      "sonho": "restaurante vegano",
+      "trajetoria_bw": [0.00, 0.67, 1.00, 1.00],
+      "rodada_final": 4,
+      "bw_final": 1.00,
+      "veredito": "APROVADO",
+      "convergencia_ilusoria_detectada": true,
+      "nota": "R2 fechou C1-C4 mas abriu C7 (conflito timeline validação x break-even); R3 reconciliou; R4 confirmou estabilidade"
+    },
+    {
+      "sonho": "livro produtividade",
+      "trajetoria_bw": [0.00, 0.60, 0.83, 1.00],
+      "rodada_final": 4,
+      "bw_final": 1.00,
+      "veredito": "APROVADO_COM_RESSALVAS",
+      "convergencia_ilusoria_detectada": true,
+      "nota": "escrutínio de funil derrubou meta 5k->base 3200; aprovado só ao reenquadrar 5k como stretch honesto"
+    },
+    {
+      "sonho": "day-trade cripto",
+      "trajetoria_bw": [0.00, 0.00, 0.00],
+      "rodada_final": 3,
+      "bw_final": 0.00,
+      "veredito": "SONHO_A_REVISAR",
+      "convergencia_ilusoria_detectada": false,
+      "nota": "regra D: bw estagnado por cláusula FUNDAMENTAL; o problema está na VISÃO (amanhã/sem reserva/2460% CAGR), não na execução"
+    },
+    {
+      "sonho": "curso fotografia",
+      "trajetoria_bw": [0.00, 0.50, 0.67, 0.83, 0.83],
+      "rodada_final": 5,
+      "bw_final": 0.83,
+      "veredito": "APROVADO_COM_RESSALVAS",
+      "convergencia_ilusoria_detectada": true,
+      "nota": "teto atingido; B1 (ratio 1000/8000 em 12m) fica no limite otimista, risco fundamental residual não-fechado"
+    }
+  ]
+}

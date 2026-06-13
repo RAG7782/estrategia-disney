@@ -30,5 +30,25 @@
       {"text": "OBJ-6 metas LinkedIn sem gatilho de recalibracao", "resolved": false, "fundamental": false},
       {"text": "OBJ-7 funil de captura inconsistente (480 cliques vs 15000 visitas)", "resolved": false, "fundamental": false}
     ]
+  },
+  {
+    "round": 4,
+    "note": "Realista v3 reconciliou: OBJ-7 meta 300->72 derivada (480 cliques x 15%); OBJ-6 metas provisorias + gatilho N=3. R4 e revisao, Critico ainda nao reavaliou nesta entrada",
+    "blocking_clauses": [
+      {"text": "OBJ-1 motor de aquisicao", "resolved": true, "fundamental": true},
+      {"text": "OBJ-2 meta derivada", "resolved": true, "fundamental": true},
+      {"text": "OBJ-4 horas", "resolved": true, "fundamental": false},
+      {"text": "OBJ-5 gate D+180", "resolved": true, "fundamental": false},
+      {"text": "OBJ-6 metas LinkedIn provisorias + gatilho N=3", "resolved": true, "fundamental": false},
+      {"text": "OBJ-7 funil reconciliado 40x12x0.15=72 banda 48-120", "resolved": true, "fundamental": false}
+    ]
+  },
+  {
+    "round": 5,
+    "note": "Critico v5 (teto regra C) confirmou OBJ-6/OBJ-7 verdadeiras, varreu jusante, 0 bloqueantes falsas, so 3 refinamentos (nao contam). CONVERGENCIA",
+    "blocking_clauses": [
+      {"text": "OBJ-6 metas LinkedIn provisorias", "resolved": true, "fundamental": false},
+      {"text": "OBJ-7 funil reconciliado", "resolved": true, "fundamental": false}
+    ]
   }
 ]
