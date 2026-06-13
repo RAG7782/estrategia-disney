@@ -2,16 +2,16 @@
 
 > Sonho: **{TITULO_DO_SONHO}**
 > Rodadas executadas: **{N_RODADAS}** · `bridge_width` final: **{BRIDGE_WIDTH_FINAL}** (θ=0.85) · Veredito: **{VEREDITO}**
-> Crítico: **{MODO_CRITICO}** (solo / multi-persona) · Cláusulas únicas geradas: **{N_CLAUSULAS}** · Afirmações quantitativas com fonte: **{PCT_FONTE}%** (meta 100%)
+> Critic: **{MODO_CRITICO}** (solo / multi-persona) · Cláusulas únicas geradas: **{N_CLAUSULAS}** · Afirmações quantitativas com fonte: **{PCT_FONTE}%** (meta 100%)
 
 ---
 
-## 🌟 A VISÃO (Sonhador)
+## 🌟 A VISÃO (Visionary)
 {VISAO}
 
 ---
 
-## 🛠️ O PLANO APROVADO (Realista, após {N_RODADAS} rodadas)
+## 🛠️ O PLANO APROVADO (Planner, após {N_RODADAS} rodadas)
 
 ### Fases e passos
 {PLANO_FINAL_FASES}
@@ -29,7 +29,7 @@
 
 ## 🔄 HISTÓRICO DE RODADAS (como o plano foi temperado)
 
-| Rodada | `bridge_width` | Cláusulas bloqueantes (Crítico) | Cláusulas fechadas (Realista) | Status |
+| Rodada | `bridge_width` | Cláusulas bloqueantes (Critic) | Cláusulas fechadas (Planner) | Status |
 |--------|----------------|----------------------------------|-------------------------------|--------|
 {LINHAS_HISTORICO}
 
@@ -59,6 +59,6 @@
 ---
 
 ## 🧠 Instrumentação (rastro de qualidade)
-- **Gate de densidade (P4):** devoluções por baixa densidade nesta execução: {N_DEVOLUCOES_DENSIDADE} (rodadas de Crítico economizadas)
+- **Gate de densidade (P4):** devoluções por baixa densidade nesta execução: {N_DEVOLUCOES_DENSIDADE} (rodadas de Critic economizadas)
 - **Loop AIP (P5):** intenção pendente fechada? {INTENT_FECHADA} {INTENT_ID}
 - **Sentinel (P6):** afirmações quantitativas com fonte: {PCT_FONTE}% (meta 100%)

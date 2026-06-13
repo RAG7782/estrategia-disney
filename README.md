@@ -4,11 +4,11 @@ Forja uma ideia bruta num **plano de ação executável e testado** — não ape
 
 Submete a ideia a três papéis de pensamento **em sequência** (a chave do método), cada um como sub-agente isolado:
 
-1. **Visionário** — visão sem inibição (corre solto)
-2. **Planejador** — plano de ação concreto, com critérios verificáveis e guarda anti-alucinação
-3. **Crítico construtivo** — objeções como cláusulas decidíveis
+1. **Visionary** — visão sem inibição (corre solto)
+2. **Planner** — plano de ação concreto, com critérios verificáveis e guarda anti-alucinação
+3. **Constructive Critic** — objeções como cláusulas decidíveis
 
-O ciclo Planejador⇄Crítico itera ≥3 rodadas até convergir.
+O ciclo Planner⇄Critic itera ≥3 rodadas até convergir.
 
 ## Diferencial: convergência medida, não opinada
 
@@ -24,7 +24,7 @@ Validado empiricamente (N=5 ideias diversas): em **80% dos casos** o `bridge_wid
 
 ## Flags
 
-- `--multi-model` — Crítico de 3 personas (Auditor / Cético / Advogado do Diabo) via têmpera multi-modelo. Amplifica a geração de objeções; **não** decide a parada.
+- `--multi-model` — Critic de 3 personas (Auditor / Cético / Advogado do Diabo) via têmpera multi-modelo. Amplifica a geração de objeções; **não** decide a parada.
 
 ## Estrutura
 
@@ -41,7 +41,7 @@ Acionada por linguagem natural: *"transforma essa ideia em plano"*, *"valida ess
 
 ## Fundamentação
 
-Modela a sequência cognitiva que **Walt Disney** usava para transformar visões em filmes — três modos de pensar *em sequência, não simultaneamente* (Sonhador / Realista / Crítico) — formalizada por **Robert Dilts & Todd Epstein**. A contribuição original aqui é **instrumentar essa sequência com uma parada por métrica auditável** (`bridge_width`), em vez de parar por impressão.
+Modela a sequência cognitiva que **Walt Disney** usava para transformar visões em filmes — três modos de pensar *em sequência, não simultaneamente* (Visionary / Planner / Critic) — formalizada por **Robert Dilts & Todd Epstein**. A contribuição original aqui é **instrumentar essa sequência com uma parada por métrica auditável** (`bridge_width`), em vez de parar por impressão.
 
 ## Licença
 
