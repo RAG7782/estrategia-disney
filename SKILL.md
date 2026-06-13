@@ -4,7 +4,7 @@ description: >
   Forja uma ideia bruta num plano de ação executável e testado. Submete a ideia a TRÊS
   papéis de pensamento em SEQUÊNCIA, cada um como sub-agente isolado: Visionary (visão
   sem inibição), Planner (plano de ação concreto com critérios verificáveis) e Critic
-  construtivo (falhas e brechas como cláusulas decidíveis). Roda 1 passagem completa e
+  (falhas e brechas como cláusulas decidíveis). Roda 1 passagem completa e
   depois itera o ciclo Planner⇄Critic por ≥3 rodadas até a CONVERGÊNCIA SER MEDIDA —
   não opinada: a parada é `bridge_width = cláusulas bloqueantes resolvidas / totais ≥ 0.85`,
   não "o Critic achou bom". Critérios de sucesso viram testes executáveis (Verify); o
@@ -16,7 +16,7 @@ description: >
   formalizada por Dilts & Epstein, instrumentada aqui com parada por métrica auditável.
 ---
 
-# Skill: Estratégia de Criatividade Disney
+# idea-forge — ideia → plano executável testado
 
 > *"Walt usava os três estilos — mas em sequência, não ao mesmo tempo. É só isso que separa quem realiza de quem apenas sonha."*
 
